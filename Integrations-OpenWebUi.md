@@ -14,8 +14,23 @@ You can use Kokoro as the model in OpenWebUI. Here's how you can integrate it:
 
 ### Use Mapped OpenAI Voices
    - OpenWebUI supports mapped OpenAI voices. You can use any of the mapped voices directly.
-   - To use a specific voice, set the `voice` parameter to the desired voice name.
+     - e.g. `alloy,echo,fable,onyx,nova,shimmer`
+   - You can see how it's currently mapped in api/src/core/openai_mappings.json, and modify (if running from compose or uv), or see the current mapping (at time of this post) as:
+```json
+    "voices": {
+        "alloy": "am_adam",
+        "ash": "af_nicole",
+        "coral": "bf_emma",
+        "echo": "af_bella",
+        "fable": "af_sarah",
+        "onyx": "bm_george",
+        "nova": "bf_isabella",
+        "sage": "am_michael",
+        "shimmer": "af_sky"
+}
+```
 
 ### Use Direct Voice Names
    - If you prefer, you can use the direct voice names provided by Kokoro.
-   - Set the `voice` parameter to the desired voice name.
+   - Set the `voice` parameter to the desired voice name (without the file extension) 
+   - e.g `af_nicole','am_micheal', etc
