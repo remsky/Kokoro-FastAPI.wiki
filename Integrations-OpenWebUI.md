@@ -3,8 +3,10 @@
 
 ## Setup -> Setting Base URL
 
-- If you are running OpenWebUI as a Docker container, you need to change the base URL to `http://host.docker.internal:8880/v1` in OpenWebUI, or similar, depending on your operation system and configurations.
-- If not, you will need to point it at `http://localhost:8880/v1`
+- If you are running OpenWebUI as a Docker container, you need to change the base URL in OpenWebUI settings to
+  - `http://host.docker.internal:8880/v1`
+- If not, you will need to point it at 
+  - `http://localhost:8880/v1`
 
 This ensures that OpenWebUI can communicate with the Kokoro FastAPI wrapper running in another Docker container.
 
