@@ -1,4 +1,3 @@
 # Troubleshooting
 
-## Missing Models
-[Troubleshooting missing models](#)
+See the Issues section to see if your bug has been or is being addressed.
