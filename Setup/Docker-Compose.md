@@ -1,7 +1,4 @@
-
-
-
-Quick Start (docker compose)
+## Building up from source
 
 1. Install prerequisites, and start the service using Docker Compose (Full setup including UI):
    - Install [Docker](https://www.docker.com/products/docker-desktop/)

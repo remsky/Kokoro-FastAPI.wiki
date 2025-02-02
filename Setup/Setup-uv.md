@@ -1,8 +1,6 @@
-## Using UV to run 
+## Using UV to run directly
 
-
-
-1. Install prerequisites ():
+1. Install prerequisites:
    - Install [astral-uv](https://docs.astral.sh/uv/)
    - You may also have to install espeak on your system manually
    - Clone the repository:

@@ -1,4 +1,3 @@
-
 ## Run pre-built Docker images
 
 Pre built images are available to run, with arm/multi-arch support, and baked in models

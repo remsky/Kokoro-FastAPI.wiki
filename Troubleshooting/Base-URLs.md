@@ -1,8 +1,6 @@
-# Base URLs and Accessing Endpoints
+## Common Base URLs 
 
-## Base URLs
-
-The base URL for accessing the API endpoints can vary depending on how you are accessing the service. Here are the common base URLs:
+The base URL for accessing the API endpoints can vary depending on how you are accessing the service, your docker setup, etc. Here are the common base URLs:
 
 - **From the host machine**: `http://localhost:8880`
 - **From another Docker container**: `http://host.docker.internal:8880`
