@@ -16,13 +16,13 @@ Once you have the API running, the base url will depend on whether you are runni
 
    <img src="https://github.com/user-attachments/assets/693d3305-2fce-49ad-b4e0-4dcc5c65832e" alt="Enable settings" width="600" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;" />
 
-4. You may have to hit the `Reload` button (the one right next to where it says OpenAI Compatible)
-
-   <img src="https://github.com/user-attachments/assets/e2ba7f53-4533-4ef9-8fc4-7e2a7406b2a6" alt="Reload button" width="600" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;" />
-
-5. Fill in the provider endpoints:
+4. Fill in the provider endpoints:
    - If running directly: `http://localhost:8880/v1/audio/speech`
    - If running in Docker: `http://host.docker.internal:8880/v1/audio/speech`
+
+5. You may have to hit the `Reload` button (the one right next to where it says OpenAI Compatible) to have it open up the remaining settings.
+
+   <img src="https://github.com/user-attachments/assets/e2ba7f53-4533-4ef9-8fc4-7e2a7406b2a6" alt="Reload button" width="600" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;" />
 
 6. Set the model as `kokoro`, the API Key as `not-needed`
 
