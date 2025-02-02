@@ -1,11 +1,7 @@
-# Docker Compose Setup Guide
 
-Dockerized FastAPI wrapper for [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) text-to-speech model
 
-## Get Started
 
-<details>
-<summary>Quick Start (docker compose)</summary>
+Quick Start (docker compose)
 
 1. Install prerequisites, and start the service using Docker Compose (Full setup including UI):
    - Install [Docker](https://www.docker.com/products/docker-desktop/)
@@ -21,5 +17,3 @@ Dockerized FastAPI wrapper for [Kokoro-82M](https://huggingface.co/hexgrad/Kokor
         # python ../scripts/download_model.py --type pth  # for GPU
         # python ../scripts/download_model.py --type onnx # for CPU
         ```
-
-</details>

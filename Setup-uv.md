@@ -1,14 +1,10 @@
-# uv Setup Guide
+## Using UV to run 
 
-Dockerized FastAPI wrapper for [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) text-to-speech model
 
-## Get Started
-
-<details>
-<summary>Direct Run (via uv)</summary>
 
 1. Install prerequisites ():
    - Install [astral-uv](https://docs.astral.sh/uv/)
+   - You may also have to install espeak on your system manually
    - Clone the repository:
         ```bash
         git clone https://github.com/remsky/Kokoro-FastAPI.git
@@ -25,4 +21,3 @@ Dockerized FastAPI wrapper for [Kokoro-82M](https://huggingface.co/hexgrad/Kokor
         ./start-gpu.sh
         ```
 
-</details>
