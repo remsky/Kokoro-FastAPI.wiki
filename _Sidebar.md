@@ -1,6 +1,5 @@
-# Sidebar
-
 ## Table of Contents
+- [Home](Home)
 - [Setup](Setup)
   - [Docker](Setup-Docker)
   - [Docker Compose](Setup-Docker-Compose)
