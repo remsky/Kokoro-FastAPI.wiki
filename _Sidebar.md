@@ -5,6 +5,7 @@
   - [Docker Compose](Setup-Docker-Compose)
   - [uv](Setup-uv)
 - [Integrations](Integrations)
+- [Base URLs](Troubleshooting/Base-URLs.md)
   - [OpenAI Python Library](Integrations-OpenAI)
   - [OpenWebUi](Integrations-OpenWebUi)
   - [SillyTavern](Integrations-SillyTavern)
