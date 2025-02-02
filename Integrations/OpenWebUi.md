@@ -1,8 +1,8 @@
-# OpenWebUi Integration Guide
+## OpenWebUi Integration Guide
 
-## Using Kokoro as the Model
+### Using Kokoro as the Model
 
-You can use Kokoro as the model in OpenWebUI. Here’s how you can integrate it:
+You can use Kokoro as the model in OpenWebUI. Here's how you can integrate it:
 
 1. **Set the Model**:
    - In OpenWebUI, go to the settings or configuration section.

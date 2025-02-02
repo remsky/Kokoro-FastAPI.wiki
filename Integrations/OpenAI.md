@@ -1,11 +1,11 @@
-# OpenAI Integration Guide
+## OpenAI Integration Guide
 
-## Using Kokoro as the Model
+### Using Kokoro as the Model
 
-You can use Kokoro as the model with OpenAI. Here’s how you can integrate it:
+You can use Kokoro as the model with OpenAI. Here's how you can integrate it:
 
 1. **Install OpenAI Python Library**:
-   - If you haven’t already, install the OpenAI Python library:
+   - If you haven't already, install the OpenAI Python library:
      ```bash
      pip install openai
      ```
