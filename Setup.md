@@ -1,3 +1,4 @@
+## Setup Instructions
 
 You can run in a variety of ways. The easiest, to just have your endpoint up and running with the WebUI quickly, is the docker run. These images have been prebuilt, with a model and voicepacks baked in. 
 
