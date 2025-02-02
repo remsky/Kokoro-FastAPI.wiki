@@ -10,4 +10,4 @@
   - [SillyTavern](Integrations-SillyTavern)
 - [Troubleshooting](Troubleshooting)
   - [Missing Models](Troubleshooting-Missing-Models)
-  - [Base URLs](Troubleshooting/Base-URLs)
+  - [Base URLs](Troubleshooting-Base-URLs)
