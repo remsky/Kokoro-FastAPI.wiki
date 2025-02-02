@@ -1,4 +1,3 @@
-### Pages
 
 * [Home](Home)
 * [Integrations](Integrations/Integrations)
