@@ -1,5 +1,6 @@
-## Kubernetes Helm chart installation with GPU
 
+## Kubernetes Helm chart installation with GPU
+> Thanks to [@zucher](https://github.com/zucher) for the PR and Wiki guide [Add Helm chart #157](https://github.com/remsky/Kokoro-FastAPI/pull/157)
 ## Installation Guide
 
 ### 1. Prerequisites
@@ -93,4 +94,3 @@ helm upgrade kokoro-fastapi . \
   helm rollback kokoro-fastapi -n <target-namepsace>
   ```
 
-Thanks to [@zucher](https://github.com/zucher) for the PR and Wiki guide [Add Helm chart #157](https://github.com/remsky/Kokoro-FastAPI/pull/157)
