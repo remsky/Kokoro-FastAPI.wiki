@@ -8,6 +8,8 @@
   * [Docker Compose](Setup-DockerCompose)
   * [uv](Setup-uv)
   * [Kubernetes](Setup-Kubernetes)
+* [HowTo](HowTo-HowTo)
+  * [Decode OGG/Opus](HowTo-Opus)
 * [Troubleshooting](Troubleshooting-Troubleshooting)
   * [Missing Models](Troubleshooting-MissingModels)
   * [Base URLs](Troubleshooting-BaseURLs)
