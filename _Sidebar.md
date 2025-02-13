@@ -7,6 +7,7 @@
   * [Docker](Setup-Docker)
   * [Docker Compose](Setup-DockerCompose)
   * [uv](Setup-uv)
+  * [Kubernetes](Setup-Kubernetes)
 * [Troubleshooting](Troubleshooting-Troubleshooting)
   * [Missing Models](Troubleshooting-MissingModels)
   * [Base URLs](Troubleshooting-BaseURLs)
