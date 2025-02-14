@@ -3,6 +3,7 @@
   * [OpenAI](Integrations-OpenAI)
   * [OpenWebUi](Integrations-OpenWebUi)
   * [SillyTavern](Integrations-SillyTavern)
+  * [DigitalOcean](Integrations-DigitalOcean)
 * [Setup](Setup-Setup)
   * [Docker](Setup-Docker)
   * [Docker Compose](Setup-DockerCompose)
