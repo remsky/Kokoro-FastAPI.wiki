@@ -48,20 +48,25 @@ helm install kokoro-fastapi . --namespace <target-namespace> --create-namespace 
 #### Example `my-custom-values.yaml`
 Here is an example of a simple `values.yaml` file:
 ```yaml
-replicaCount: 2
-
-image:
+kokoroTTS:
+  replicaCount: 2
   repository: ghcr.io/remsky/kokoro-fastapi-gpu
-  tag: v0.2.1
+  tag: latest
   pullPolicy: IfNotPresent
 
 ingress:
-    enabled: true
-    host:
-        name: my-kokoro-endpoint.dev
+  enabled: true
+  className: nginx
+  hosts:
+    - host: my-kokoro-endpoint.dev
+      paths:
+        - path: /
+          pathType: Prefix
 
 ...
 ```
+
+See `values.yaml` for the full set, and `examples/` for AKS and GPU operator configs.
 
 ### Overriding Values Directly
 You can override specific values directly in the Helm install command:
@@ -69,8 +74,8 @@ You can override specific values directly in the Helm install command:
 helm install kokoro-fastapi . \
   --namespace <target-namespace> \
   --create-namespace \
-  --set replicaCount=2 \
-  --set image.tag=v0.2.1
+  --set kokoroTTS.replicaCount=2 \
+  --set kokoroTTS.tag=latest
 ```
 
 ## Updating the Deployment
@@ -83,14 +88,14 @@ helm upgrade kokoro-fastapi . -n <target-namespace> -f my-custom-values.yaml
 Or using directly overridden values:
 ```bash
 helm upgrade kokoro-fastapi . \
-  -n <target-namepsace> \
-  --set replicaCount=1
+  -n <target-namespace> \
+  --set kokoroTTS.replicaCount=1
 ```
 
 ### Important Notes
 
 - **Rollback**: If something goes wrong, you can rollback to the previous version:
   ```bash
-  helm rollback kokoro-fastapi -n <target-namepsace>
+  helm rollback kokoro-fastapi -n <target-namespace>
   ```
 

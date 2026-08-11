@@ -69,7 +69,7 @@ ssh root@YOUR_DROPLET_IP
 As Docker is pre-installed, run the following command on your Droplet (within the ssh connection) and you're in:
 
 ```bash
-docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:v0.2.2
+docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu:latest
 ```
 
 This command will:
