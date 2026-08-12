@@ -1,16 +1,1 @@
-## Building up from source
-
-1. Install prerequisites, and start the service using Docker Compose (Full setup including UI):
-   - Install [Docker](https://www.docker.com/products/docker-desktop/)
-   - Clone the repository:
-        ```bash
-        git clone https://github.com/remsky/Kokoro-FastAPI.git
-        cd Kokoro-FastAPI
-
-        cd docker/gpu # OR
-        # cd docker/cpu # Run this or the above
-        docker compose up --build
-        # if you are missing any models, run:
-        # python ../scripts/download_model.py --type pth  # for GPU
-        # python ../scripts/download_model.py --type onnx # for CPU
-        ```
+Moved to [Get Started](https://github.com/remsky/Kokoro-FastAPI/blob/master/README.md#get-started) in the main repo README.

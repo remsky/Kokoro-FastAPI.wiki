@@ -1,1 +1,1 @@
-Short guides for specific tasks that come up often enough to write down. See the sidebar for what's here.
+Moved to [docs/internals/](https://github.com/remsky/Kokoro-FastAPI/tree/master/docs/internals) in the main repo, where it can take PRs.
